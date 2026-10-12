@@ -4,6 +4,10 @@
 **Target Region:** `eu-north-1` (Europe - Stockholm)  
 **Status:** Functional Analytics Pipeline & Scheduled Remediation Prototype  
 
+> [!NOTE]
+> **Environment & Implementation Context:**  
+> This project was developed and validated in an AWS Academy sandbox environment (November–December 2025). As sandbox environments expire, this repository preserves the exact implementation artifacts: Athena SQL queries, serverless Lambda handler, EventBridge scheduling configurations, architecture diagrams, project report, and AWS Management Console verification screenshots.
+
 ---
 
 ## Table of Contents
@@ -29,6 +33,7 @@
 - [Repository Structure](#repository-structure)
 - [Setup and Execution Guide](#setup-and-execution-guide)
 - [Future Improvements](#future-improvements)
+- [Author](#author)
 
 ---
 
@@ -355,3 +360,11 @@ aws-finops-automation-engine/
 - **Notification & Approval Workflows:** Integrate Amazon SNS to notify engineering teams via email or Slack prior to stopping idle instances.
 - **Managed Visualization Dashboard:** Revisit QuickSight dashboard configuration or connect Grafana / open-source BI tooling once supported in the deployment region.
 - **Empirical Savings Auditing:** Measure before-and-after spend data across consecutive billing cycles to quantify realized cost reductions.
+
+---
+
+## Author
+
+**Shivangi Dubey**  
+B.Tech Computer Science & Engineering (AI & ML)  
+SRM University-AP  
